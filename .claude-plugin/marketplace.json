@@ -14,7 +14,7 @@
         "name": "Moe Loubani"
       },
       "category": "productivity",
-      "source": ".",
+      "source": "./plugins/eod",
       "homepage": "https://github.com/moeloubani/eod-claude-skill"
     }
   ]

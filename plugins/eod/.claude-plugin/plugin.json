@@ -1,7 +1,7 @@
 {
   "name": "eod",
   "description": "End-of-day and start-of-day handoff. /eod writes a timestamped handoff to .eod/; /sod reads the latest and briefs you to resume.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "author": {
     "name": "Moe",
     "email": "moe@moe.ca"
