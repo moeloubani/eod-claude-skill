@@ -17,8 +17,11 @@ The conversation is the part that's hardest to recover. Code lives in files; dec
 
 ### Claude Code (CLI, Desktop app, IDE plugins)
 
+This repo is both a marketplace and the single plugin in it. Add the marketplace, then install the plugin:
+
 ```
-/plugin install https://github.com/moeloubani/eod-claude-skill
+/plugin marketplace add moeloubani/eod-claude-skill
+/plugin install eod@eod-claude-skill
 ```
 
 After install, both `/eod` and `/sod` are available in any session.

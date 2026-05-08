@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "eod-claude-skill",
+  "description": "Marketplace for the eod plugin: paired /eod and /sod skills for clean session handoffs.",
+  "owner": {
+    "name": "Moe Loubani",
+    "email": "moe@loubani.com"
+  },
+  "plugins": [
+    {
+      "name": "eod",
+      "description": "End-of-day and start-of-day handoff. /eod writes a timestamped handoff to .eod/; /sod reads the latest and briefs you to resume.",
+      "author": {
+        "name": "Moe Loubani"
+      },
+      "category": "productivity",
+      "source": ".",
+      "homepage": "https://github.com/moeloubani/eod-claude-skill"
+    }
+  ]
+}
