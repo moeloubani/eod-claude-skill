@@ -4,7 +4,7 @@
   "description": "Marketplace for the eod plugin: paired /eod and /sod skills for clean session handoffs.",
   "owner": {
     "name": "Moe Loubani",
-    "email": "moe@loubani.com"
+    "email": "moe@moe.ca"
   },
   "plugins": [
     {
