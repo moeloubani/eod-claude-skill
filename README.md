@@ -9,9 +9,14 @@ Each `/eod` run creates a new timestamped file, so `.eod/` becomes a chronologic
 
 ## Why
 
-Claude's prompt cache expires after ~5 minutes of inactivity. Walk away for lunch, come back, and the next session starts cold — slower, more expensive, and the model has to reconstruct context from scratch. `eod` / `sod` capture the load-bearing state *before* you walk away and replay it to the next session in a digestible form.
+Claude's prompt cache expires after a period of inactivity. Walk away for lunch, come back, and the next session starts cold — slower, more expensive, and the model has to reconstruct context from scratch. `eod` / `sod` capture the load-bearing state *before* you walk away and replay it to the next session in a digestible form.
 
-The conversation is the part that's hardest to recover. Code lives in files; decisions, rejected alternatives, dead ends, and casual user preferences only live in chat. The skills explicitly mine for that context.
+How long you have depends on how you sign in:
+
+- **Claude subscription** — the main conversation gets a 1-hour cache by default.
+- **API key or cloud provider** — 5 minutes by default. Set `promptCacheTtl` to `"1h"` in `settings.json` (or `CLAUDE_CODE_PROMPT_CACHE_TTL=1h`) to match the subscription behaviour. Requires Claude Code v2.1.242 or later.
+
+Either way, the cache is only half the problem. The conversation is the part that's hardest to recover: code lives in files, but decisions, rejected alternatives, dead ends, and casual user preferences only live in chat. The skills explicitly mine for that context, and the handoff file is what survives.
 
 ## Install
 
@@ -30,7 +35,7 @@ After install, both `/eod` and `/sod` are available in any session.
 
 Skills must be uploaded individually. For each skill (`eod` and `sod`):
 
-1. Download `skills/<name>/SKILL.md` from this repo.
+1. Download `plugins/eod/skills/<name>/SKILL.md` from this repo.
 2. Place it in a folder named `<name>/` so the structure is `<name>/SKILL.md`.
 3. Zip: `zip -r <name>.zip <name>/`
 4. In Claude.ai, go to **Settings → Customize → Skills → Upload a skill** and upload the zip.
